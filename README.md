@@ -1,4 +1,4 @@
-# Cräzzy Goat Arena 🏓
+# Cräzzy Goat Arena
 
 Website for **Cräzzy Goat Arena**, the first arena dedicated exclusively to **pickleball** in Lagoa Santa (MG, Brazil), located on the lakeside promenade above the Giro restaurant. The site was designed and developed by [Virginia Borja](https://virginiaborja.github.io/webdeveloper/) as a client project.
 
