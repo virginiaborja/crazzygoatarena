@@ -3,7 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Crazzy Goat Arena</title>
+  <title>Cräzzy Goat Arena</title>
+  <meta name="description" content="Cräzzy Goat Arena — a primeira arena dedicada exclusivamente ao pickleball em Lagoa Santa (MG). Locação de quadras, aulas para todos os níveis e espaço para eventos." />
+  <meta property="og:title" content="Cräzzy Goat Arena" />
+  <meta property="og:description" content="A primeira arena dedicada exclusivamente ao pickleball em Lagoa Santa (MG)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Cräzzy Goat Arena" />
 
   <!-- Font and Icons -->
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
@@ -24,11 +29,15 @@
       padding: 0;
     }
 
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 70px; /* keeps section titles clear of the sticky header */
+    }
+
     body {
       font-family: 'Poppins', sans-serif;
       background-color: var(--preto);
       color: var(--lilas-claro);
-      scroll-behavior: smooth;
     }
 
     header {
@@ -150,6 +159,7 @@
 
     .sobre-nos img {
       width: 450px;
+      max-width: 100%;
       border-radius: 15px;
       box-shadow: 0 0 20px rgba(199, 125, 255, 0.2);
       transition: transform 0.4s;
@@ -266,6 +276,47 @@
       font-size: 0.9rem;
       border-top: 1px solid var(--lilas);
     }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      html {
+        scroll-padding-top: 130px;
+      }
+
+      header {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+      }
+
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem 1.25rem;
+      }
+
+      nav a {
+        margin-left: 0;
+      }
+
+      .hero h1 {
+        font-size: 2.4rem;
+        letter-spacing: 1px;
+      }
+
+      section {
+        padding: 4rem 1.25rem;
+      }
+
+      h2 {
+        font-size: 2rem;
+      }
+
+      .sobre-nos-text {
+        font-size: 1rem;
+      }
+    }
   </style>
 </head>
 
@@ -273,19 +324,19 @@
 
 <header>
   <div class="logo-space">
-    <img src="images/logo.jpg" alt="Crazzy Goat Arena Logo">
+    <img src="images/logo.jpg" alt="Cräzzy Goat Arena Logo">
   </div>
   <nav>
     <a href="#sobre">Sobre Nós</a>
     <a href="#oferecemos">Oferecemos</a>
-    <a href="#oferecemos">Horários e Local</a>
+    <a href="#local">Horários e Local</a>
     <a href="#contato">Contato</a>
   </nav>
 </header>
 
   <section class="hero">
     <div class="hero-content">
-      <h1>Crazzy Goat Arena</h1>
+      <h1>Cräzzy Goat Arena</h1>
       <p>Venha jogar pickleball conosco em Lagoa Santa!</p>
     </div>
   </section>
@@ -295,11 +346,11 @@
     <div class="sobre-nos">
       <img src="images/sobre.jpg" alt="Arena de pickleball">
       <div class="sobre-nos-text">
-        <p><strong>Crazzy Goat Arena</strong> é a primeira arena dedicada exclusivamente ao <strong>Pickleball</strong> em Lagoa Santa, localizada na orla da lagoa, acima do restaurante Giro. 
+        <p><strong>Cräzzy Goat Arena</strong> é a primeira arena dedicada exclusivamente ao <strong>Pickleball</strong> em Lagoa Santa, localizada na orla da lagoa, acima do restaurante Giro. 
 <br><br>
 Nossa estrutura conta com quadras modernas de alto padrão, <strong>aulas para todos os níveis</strong> — do iniciante ao avançado — e um ambiente descontraído perfeito para eventos, torneios e confraternizações.  
 <br><br>
-Na Crazzy Goat Arena, o esporte vai além do jogo: é energia, diversão e conexão entre pessoas que compartilham a mesma paixão.</p>
+Na Cräzzy Goat Arena, o esporte vai além do jogo: é energia, diversão e conexão entre pessoas que compartilham a mesma paixão.</p>
 
       </div>
     </div>
@@ -335,7 +386,7 @@ Na Crazzy Goat Arena, o esporte vai além do jogo: é energia, diversão e conex
       <p><i class="fas fa-map-marker-alt"></i> <strong>Endereço:</strong><br><br>
       Av. Getúlio Vargas, 1280<br>
       Centro, Lagoa Santa - MG, 33400-000<br>
-      Orla de lagoa, acima do restaurante Giro</p>
+      Orla da lagoa, acima do restaurante Giro</p>
       <br><br>
     </div>
 
@@ -356,7 +407,7 @@ Na Crazzy Goat Arena, o esporte vai além do jogo: é energia, diversão e conex
 
   <section id="contato">
     <h2>Contato</h2>
-    <form action="mailto:seuemail@gmail.com" method="POST" enctype="text/plain">
+    <form action="mailto:cgoatarena@gmail.com" method="POST" enctype="text/plain">
       <input type="text" name="nome" placeholder="Seu nome" required>
       <input type="email" name="email" placeholder="Seu e-mail" required>
       <textarea name="mensagem" rows="5" placeholder="Sua mensagem" required></textarea>
@@ -371,7 +422,7 @@ Na Crazzy Goat Arena, o esporte vai além do jogo: é energia, diversão e conex
   </section>
 
   <footer>
-    © 2025 Crazzy Goat Arena — Todos os direitos reservados.
+    © 2025 Cräzzy Goat Arena — Todos os direitos reservados.
   </footer>
 
 </body>
